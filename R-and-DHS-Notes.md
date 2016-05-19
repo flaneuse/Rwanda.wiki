@@ -11,4 +11,4 @@ Once you have set up the design, you can use it as follows:
 
 ===  
 
-[DHS Recode](http://dhsprogram.com/pubs/pdf/DHSG4/Recode6_DHS_22March2013_DHSG4.pdf)  
+[DHS Recode](http://dhsprogram.com/pubs/pdf/DHSG4/Recode6_DHS_22March2013_DHSG4.pdf) - recode manual
